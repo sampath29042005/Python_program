@@ -106,8 +106,21 @@ else:
     print("It is not divisible by 2&3",f)
 
 #%%
+n1 = int(input("Enter a number:"))
+n2 = int(input("Enter a number:"))
+n3 = int(input("Enter a number:"))
+if n1 > n2 and n1 > n3:
+    print("n1 is greater",n1)
+elif n2 > n1 and n2 > n3:
+    print("n2 is greater",n2)
+elif n3 > n1 and n3 > n2:
+    print("n3 is greater",n3)
+else:
+    print("all are equal",n1,n2,n3)
+
+#%%
 l = int(input("Enter a number:"))
-if (n%3 == 0 and n%9 == 0) or n%6 == 0 :
+if (l%3 == 0 and l%9 == 0) or l%6 == 0 :
     print("yes",l)
 else:
     print("no",l)
@@ -119,30 +132,79 @@ if val > 1000 and val < 1500:
 else:
     print("no",val)
 # %%
-year = int(input("Enter a year:"))
+year = int(input("year:"))
 if year%4 == 0:
+    print("It is a leap year",year)
+elif year%400 == 0 and year%100 != 0:
     print("It is a leap year",year)
 else:
     print("It is not a leap year",year)
 # %%
-# write a program to dispaly the day of the week based on a number(1-7)
-day = int(input("Enter a number (1-7): "))
+day = int(input("day number: "))
 if day == 1:
-    print("Monday")
-elif day == 2:
-    print("Tuesday")
-elif day == 3:
-    print("Wednesday")
-elif day == 4:
-    print("Thursday")
-elif day == 5:
-    print("Friday")
-elif day == 6:
-    print("Saturday")
-elif day == 7:
     print("Sunday")
+elif day == 2:
+    print("Monday")
+elif day == 3:
+    print("Tuesday")
+elif day == 4:
+    print("Wednesday")
+elif day == 5:
+    print("Thursday")
+elif day == 6:
+    print("Friday")
+elif day == 7:
+    print("Saturday")
 else:
     print("Invalid input")
 
 #%%
-# write a program to for simple calculator to perform addition, substraction, multiplication, division, modulus, exponent, floor division. based on user choice.
+calculator = input()
+n1 = int(input("Enter a number:"))
+n2 = int(input("Enter a number:"))
+op = input()
+if calculator == "on":
+    if op == "+":
+        print("Addition:",n1+n2)
+    elif op == "-":
+        print("Subtraction:",n1-n2)
+    elif op == "*":
+        print("Multiplication:",n1*n2)
+    elif op == "/":
+        print("Division:",n1/n2)
+    elif op == "%":
+        print("Modulus:",n1%n2)
+    elif op == "**":
+        print("Exponent:",n1**n2)
+    elif op == "//":
+        print("Floor Division:",n1//n2)
+else:
+ print("Invalid operator")
+
+
+#%%
+marks = int(input("marks: "))
+if marks >= 75:
+    if marks >= 90 and marks <= 100:
+     print("A+")
+    elif marks >= 75 and marks < 90:
+     print("A")
+    elif marks >100 :
+     print("invalid")
+else:
+    print("B")
+
+# %%
+#
+uints = int(input("Enter the no of uints consumed:"))
+if uints >= 1 and uints <= 100:
+    price = uints * 2
+    print("Price:", price)
+elif uints >= 101 and uints <= 200:
+    price = uints * 3
+    print("Price:", price)
+elif uints > 200:
+    price = uints * 5
+    print("Price:", price)
+else:
+    print("Invalid input")
