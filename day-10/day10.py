@@ -194,17 +194,46 @@ if marks >= 75:
 else:
     print("B")
 
-# %%
-#
-uints = int(input("Enter the no of uints consumed:"))
-if uints >= 1 and uints <= 100:
-    price = uints * 2
-    print("Price:", price)
-elif uints >= 101 and uints <= 200:
-    price = uints * 3
-    print("Price:", price)
-elif uints > 200:
-    price = uints * 5
-    print("Price:", price)
+#%%
+units = float(input("units consumed: "))
+
+if units < 0:
+    print("Invalid units.")
+elif units <= 100:
+    bill = units * 2
+elif units <= 200:
+    bill = (100 * 2) + (units - 100) * 3
 else:
-    print("Invalid input")
+    bill = (100 * 2) + (100 * 3) + (units - 200) * 5
+
+if units >= 0:
+    print(f"Total electricity bill:",bill)
+
+#%%
+age = int(input("Enter age: "))
+
+if age < 0:
+    print("Invalid age.")
+elif age < 13:
+    print("Child")
+elif age >= 13 and age <= 19:
+    print("Teenager")
+elif age >=20 and age <= 59:
+    print("Adult")
+else:
+    print("Senior Citizen")
+
+#%%
+month = int(input("Enter month number (1-12): "))
+
+if month in (12, 1, 2):
+    print("Winter")
+elif month in (3, 4, 5):
+    print("Spring")
+elif month in (6, 7, 8):
+    print("Summer")
+elif month in (9, 10, 11):
+    print("Autumn")
+else:
+    print("Invalid month number.")
+#%%
