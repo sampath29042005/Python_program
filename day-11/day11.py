@@ -148,6 +148,7 @@ for i in s:
 print(count)
 # %%
 l = list(map(int,input().split()))
+print(l)
 sum = 0
 for i in l:
     sum += i
@@ -157,16 +158,187 @@ print(sum)
 # %%
 # list , set count 
 l = list(map(int,input().split()))
+print(l)
 count = 0
 for i in l:
     count += 1
 print(count)
 #%%
-
+s = set(map(int,input().split()))
+print(s)
+count = 0
+for i in s:
+    count += 1
+print(count)
 
 
 # %%
 # count of even in the list 
+l = list(map(int,input().split()))
+print(l)
+count = 0
+for i in l:
+    if i % 2 == 0:
+        count += 1
+print(count)
 
 # %%
 # find the number of digits in a given number
+n = int(input())
+print(n)
+count = 0
+for i in str(n):
+    count += 1
+print(count)
+# %%
+# While loop
+# it executes until the condition is fails
+# it is used to repeat the task as long as condition is true
+# syntax: we should give starting point and condition and increment/decrement 
+# while condition:
+#   statement
+i=1
+while i<=5:
+   print(i)
+   i += 1
+
+
+# %%
+i=5
+while i<= 5 and i>0:
+   print(i)
+   i -= 1
+# %%
+i=20
+while i<= 40:
+   print(i)
+   i += 2
+# %%
+i=59
+while i>= 40:
+   print(i)
+   i -= 2
+# %%
+# take us_na and pwd allow the gmail login and if not then deny it 
+us_na1 = "sampath"
+pwd1 = "123456"
+while True:
+ usna2 = input("Enter username: ")
+ pwd2 = input("Enter password: ")
+ if us_na1 == usna2 and pwd1 == pwd2:
+    print("login success")
+    break
+ elif us_na1 != usna2 and pwd1 == pwd2:
+    print("username is incorrect")
+ elif us_na1 == usna2 and pwd1 != pwd2:
+    print("password is incorrect")
+ elif us_na1 != usna2 and pwd1 != pwd2:
+    print("invalid credentials")
+ else:
+    print("login failed")
+# %%
+us_na1 = "sampath"
+pwd1 = "123456"
+usna2 = input("Enter username: ")
+pwd2 = input("Enter password: ")
+
+if us_na1 == usna2 and pwd1 == pwd2:
+   print("login success")
+elif us_na1 != usna2 and pwd1 == pwd2:
+   print("username is incorrect")
+elif us_na1 == usna2 and pwd1 != pwd2:
+   print("password is incorrect")
+elif us_na1 != usna2 and pwd1 != pwd2:
+   print("invalid credentials")
+else:
+   print("login failed")
+
+# %%
+pin = "1234"
+i=0
+while i <3:
+    p =input("enter pin")
+    if p==pin:
+        print("access granted")
+        break
+    else:
+        print("invaild pin")
+    i += 1
+else:
+ print("Blocked")
+# %%
+pwd = "12345"
+i = 0
+while i <5:
+    p =input("enter pwd")
+    if p==pwd:
+        print("access granted")
+        break
+    else:
+        print("invaild pwd")
+    i += 1
+else:
+ print("Phone Locked")
+# %%
+bill = 0
+while True:
+   p_price= int(input())
+   if p_price!= 0:
+      bill += p_price
+   else:
+      break
+print(bill)
+# %%
+bill = 0
+while True:
+   p_name = input()
+   p_price= int(input())
+   if p_price == 0:
+    print("thank you for the shoping ur bill is:",bill)
+    break
+   else:
+    bill += p_price
+
+else:
+  print("thank you for the shoping ur total bill is:",bill)
+
+# %%
+i = 0
+while i < 6:
+   i += 1
+   if i == 5:
+      continue
+   print(i)
+   
+
+# %%
+i = 0
+while i <= 20 :
+   i += 1
+   if i == 13:
+      break
+   print(i)
+# %%
+sum = 0
+while True:
+   num = int(input())
+   if num != 0:
+      sum += num
+   else:
+      break
+print(sum)
+# %%
+pwd = "12345"
+i = 0
+while i <3:
+    p =input("enter pwd")
+    if p==pwd:
+        print("access granted")
+        break
+    else:
+        print("invaild pwd")
+    i += 1
+else:
+ print("Locked")
+
+# %%
