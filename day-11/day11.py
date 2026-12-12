@@ -342,3 +342,12 @@ else:
  print("Locked")
 
 # %%
+i = 0
+while i <= 50:
+   if i%5 == 0 and i%7 == 0:
+      break
+   else:
+      print(i)
+      i += 1
+      
+# %%
