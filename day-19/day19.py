@@ -54,23 +54,82 @@ def details(name,age,course):
     print(f"Hi Myself {name} and My age is {age} and my course is {course}")
 details("sampath",22,"CSE")
 # %%
+# With Parameters, Without Return
 def greet(name):
     print(f"Hi Myself {name}")
 greet('a')
 
 #%%
+# Without Parameters, With Return
 def greet():
     return "Hi" 
 greet()
 
 #%%
+# With Parameters, With Return
 def greet(name):
     return "Hi Myself",name
 greet('a')
 
 #%%
+
 def greet():
     print("Hi Myself")
 greet()
 
-#create a function ar op result in 4 way`` 
+#create a function ar op result in 4 ways
+#%%
+# With Parameters, Without Return
+def arith_ops(a, b):
+    print("Addition:", a + b)
+    print("Subtraction:", a - b)
+    print("Multiplication:", a * b)
+    print("Division:", a / b)
+    print("Modulo:", a % b)
+    print("Floor Division:", a // b)
+    print("Power:", a ** b)
+arith_ops(10, 5)
+
+#%% 
+# Without Parameters, With Return
+def arith_ops():
+    a = 10
+    b = 5
+    return a + b, a - b, a * b, a / b, a % b, a // b, a ** b
+
+add, sub, mul, div, mod, floor_div, pow = arith_ops()
+print("Addition:", add)
+print("Subtraction:", sub)
+print("Multiplication:", mul)
+print("Division:", div)
+print("Modulo:", mod)
+print("Floor Division:", floor_div)
+print("Power:", pow)
+# %%
+# With Parameters, With Return
+def arith_ops(a, b):
+    return a + b, a - b, a * b, a / b, a % b, a // b, a ** b
+
+add, sub, mul, div, mod, floor_div, power = arith_ops(10, 5)
+print("Addition:", add)
+print("Subtraction:", sub)
+print("Multiplication:", mul)
+print("Division:", div)
+print("Modulo:", mod)
+print("Floor Division:", floor_div)
+print("Power:", power)
+
+#%%
+# Without Parameters, Without Return
+def arith_ops():
+    a = 10
+    b = 5
+    print("Addition:", a + b)
+    print("Subtraction:", a - b)
+    print("Multiplication:", a * b)
+    print("Division:", a / b)
+    print("Modulo:", a % b)
+    print("Floor Division:", a // b)
+    print("Power:", a ** b)
+
+arith_ops()
